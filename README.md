@@ -38,6 +38,8 @@ If Docker is unavailable, start MongoDB yourself and keep `MONGODB_URI` in `serv
 | `npm run dev`       | Run API and SPA together       |
 | `npm run build`     | Compile server and client      |
 | `npm start`         | Serve the API and built SPA    |
+| `npm run start:local` | Start MongoDB if needed, then the local API |
+| `start-server.cmd`  | Windows launcher for the local API |
 | `npm test`          | Run server and client tests    |
 | `npm run lint`      | Lint the workspace             |
 | `npm run typecheck` | Typecheck both packages        |
