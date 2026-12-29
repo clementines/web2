@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "MERN task manager SPA with CRUD",
+  "description": "TypeScript MERN task manager with React, Express, and MongoDB CRUD",
   "workspaces": [
     "client",
     "server"
