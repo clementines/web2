@@ -1,9 +1,13 @@
 import request from 'supertest';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '../src/app.js';
 import { loadEnv } from '../src/config/env.js';
 
-const app = createApp(loadEnv());
+let app: ReturnType<typeof createApp>;
+
+beforeAll(() => {
+  app = createApp(loadEnv());
+});
 
 describe('GET /health', () => {
   it('reports a connected database', async () => {
